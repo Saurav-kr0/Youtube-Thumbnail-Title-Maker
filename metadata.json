@@ -1,0 +1,7 @@
+{
+  "name": "YouTube Title & Thumbnail AI",
+  "description": "An AI-powered tool to help YouTube creators generate highly clickable video titles and thumbnail ideas based on their video concept.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
